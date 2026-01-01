@@ -1,0 +1,352 @@
+[Script Info]
+ScriptType: v4.00+
+SubtitleLanguage: English
+Timer: 0.0000
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+LayoutResX: 640
+LayoutResY: 360
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: TopLeft,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,7,0010,0010,0018,0
+Style: TopCenter,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: TopRight,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,9,0010,0010,0018,0
+Style: CenterLeft,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,4,0010,0010,0018,0
+Style: CenterCenter,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,5,0010,0010,0018,0
+Style: CenterRight,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,6,0010,0010,0018,0
+Style: BottomLeft,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,1,0010,0010,0018,0
+Style: BottomCenter,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: BottomRight,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,3,0010,0010,0018,0
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:03.55,0:00:06.89,BottomCenter,,0000,0000,0000,,Dammit! How did it come to this?!
+Dialogue: 0,0:00:06.97,0:00:09.47,BottomCenter,,0000,0000,0000,,Still... No matter...
+Dialogue: 0,0:00:11.01,0:00:15.68,BottomCenter,,0000,0000,0000,,As long as I have this beastkin,\NI can recover all of my losses—
+Dialogue: 0,0:00:15.76,0:00:16.80,BottomCenter,,0000,0000,0000,,Stop right there.
+Dialogue: 0,0:00:23.30,0:00:26.76,BottomCenter,,0000,0000,0000,,Terenezza was reincarnated\Nfrom another world?
+Dialogue: 0,0:00:26.84,0:00:29.51,BottomCenter,,0000,0000,0000,,Y-Yes! She's the one behind every—
+Dialogue: 0,0:00:29.59,0:00:30.68,BottomCenter,,0000,0000,0000,,Minister Godwin.
+Dialogue: 0,0:00:32.18,0:00:34.89,BottomCenter,,0000,0000,0000,,I have no idea what you're talking about.
+Dialogue: 0,0:00:35.72,0:00:36.76,BottomCenter,,0000,0000,0000,,Now...
+Dialogue: 0,0:00:37.30,0:00:40.47,BottomCenter,,0000,0000,0000,,May I kindly start punching you?
+Dialogue: 0,0:02:11.97,0:02:16.97,TopCenter,,0000,0000,0000,,MAY I CLOBBER THIS ASSHOLE PRINCE?
+Dialogue: 0,0:02:18.18,0:02:19.59,BottomCenter,,0000,0000,0000,,W-Wait!
+Dialogue: 0,0:02:19.97,0:02:22.30,BottomCenter,,0000,0000,0000,,Surely there's something you want.
+Dialogue: 0,0:02:22.39,0:02:26.97,BottomCenter,,0000,0000,0000,,With my authority,\NI can get you anything you desire!
+Dialogue: 0,0:02:27.09,0:02:28.64,BottomCenter,,0000,0000,0000,,I see.
+Dialogue: 0,0:02:28.72,0:02:30.97,BottomCenter,,0000,0000,0000,,In that case, I request a shifty-eyed,
+Dialogue: 0,0:02:31.09,0:02:32.47,BottomCenter,,0000,0000,0000,,pointy-nosed,
+Dialogue: 0,0:02:32.55,0:02:36.26,BottomCenter,,0000,0000,0000,,well-padded punching bag.
+Dialogue: 0,0:02:37.34,0:02:40.89,BottomCenter,,0000,0000,0000,,That's what you want, is it?
+Dialogue: 0,0:02:40.97,0:02:46.26,BottomCenter,,0000,0000,0000,,Shifty-eyed, pointy-nosed, well-padded...
+Dialogue: 0,0:02:47.09,0:02:49.51,BottomCenter,,0000,0000,0000,,Wait, that's me!
+Dialogue: 0,0:02:49.59,0:02:51.47,BottomCenter,,0000,0000,0000,,Well observed,
+Dialogue: 0,0:02:51.55,0:02:54.18,BottomCenter,,0000,0000,0000,,my beloved punching bag.
+Dialogue: 0,0:02:54.26,0:02:55.89,BottomCenter,,0000,0000,0000,,Overclock.
+Dialogue: 0,0:03:04.84,0:03:09.34,BottomCenter,,0000,0000,0000,,{\i1}In the realm I've created,{\i0}\N{\i1}time moves one hundred times slower.{\i0}
+Dialogue: 0,0:03:09.43,0:03:13.93,BottomCenter,,0000,0000,0000,,{\i1}Only I can move normally.{\i0}
+Dialogue: 0,0:03:15.22,0:03:19.51,BottomCenter,,0000,0000,0000,,This is for the kingdom's subjects,\Nwhom you exploited!
+Dialogue: 0,0:03:20.97,0:03:24.64,BottomCenter,,0000,0000,0000,,This is for the slaves you've tormented!
+Dialogue: 0,0:03:26.14,0:03:29.97,BottomCenter,,0000,0000,0000,,This is for Nanaka,\Nwhose life you treated like a toy!
+Dialogue: 0,0:03:31.18,0:03:34.89,BottomCenter,,0000,0000,0000,,This is for me, whom you tried to kill!
+Dialogue: 0,0:03:38.55,0:03:39.55,BottomCenter,,0000,0000,0000,,And this...
+Dialogue: 0,0:03:40.51,0:03:45.18,BottomCenter,,0000,0000,0000,,is also for me, because I just\Nwant to punch your lights out!
+Dialogue: 0,0:03:58.30,0:04:00.26,BottomCenter,,0000,0000,0000,,Thank you for your service.
+Dialogue: 0,0:04:11.72,0:04:14.76,BottomCenter,,0000,0000,0000,,{\i1}My brother will be angry with me again.{\i0}
+Dialogue: 0,0:04:16.59,0:04:19.93,BottomCenter,,0000,0000,0000,,{\i1}Overusing my blessing even caused{\i0}\N{\i1}the silver hair he called beautiful{\i0}
+Dialogue: 0,0:04:20.01,0:04:21.55,BottomCenter,,0000,0000,0000,,to be stained black.
+Dialogue: 0,0:04:24.68,0:04:26.14,BottomCenter,,0000,0000,0000,,Brother?
+Dialogue: 0,0:04:26.59,0:04:28.47,BottomCenter,,0000,0000,0000,,Me. Disappointed?
+Dialogue: 0,0:04:30.14,0:04:35.22,BottomCenter,,0000,0000,0000,,That said, I wouldn't have believed\Nit was a human fighting there.
+Dialogue: 0,0:04:36.30,0:04:37.34,BottomCenter,,0000,0000,0000,,Can you stand?
+Dialogue: 0,0:04:37.43,0:04:39.72,BottomCenter,,0000,0000,0000,,I cannot move a muscle.
+Dialogue: 0,0:04:41.34,0:04:42.30,BottomCenter,,0000,0000,0000,,Scarlet!
+Dialogue: 0,0:04:42.39,0:04:43.51,BottomCenter,,0000,0000,0000,,Lady Scarlet!
+Dialogue: 0,0:04:43.97,0:04:44.89,BottomCenter,,0000,0000,0000,,Are you safe?
+Dialogue: 0,0:04:44.97,0:04:46.01,BottomCenter,,0000,0000,0000,,Were you injured?
+Dialogue: 0,0:04:46.76,0:04:50.43,BottomCenter,,0000,0000,0000,,I appreciate your concern, but I'm fine.
+Dialogue: 0,0:04:50.51,0:04:54.09,BottomCenter,,0000,0000,0000,,Nanaka. I'm sorry I didn't come to save you.
+Dialogue: 0,0:04:54.18,0:04:56.80,BottomCenter,,0000,0000,0000,,Never mind me. I'm just glad you're safe.
+Dialogue: 0,0:04:56.89,0:04:59.22,BottomCenter,,0000,0000,0000,,Speaking of. Where's Godwin?
+Dialogue: 0,0:04:59.59,0:05:01.84,BottomCenter,,0000,0000,0000,,He went through that wall.
+Dialogue: 0,0:05:03.59,0:05:06.22,BottomCenter,,0000,0000,0000,,Die, Scarlet!
+Dialogue: 0,0:05:19.34,0:05:20.76,BottomCenter,,0000,0000,0000,,Honestly.
+Dialogue: 0,0:05:21.26,0:05:24.72,BottomCenter,,0000,0000,0000,,You never quite finish the job, do you?
+Dialogue: 0,0:05:27.34,0:05:29.30,BottomCenter,,0000,0000,0000,,Yes! I did it!
+Dialogue: 0,0:05:29.39,0:05:33.43,BottomCenter,,0000,0000,0000,,I failed to kill Scarlet,\Nbut now Julius is dead!
+Dialogue: 0,0:05:33.51,0:05:34.97,BottomCenter,,0000,0000,0000,,Damn you!
+Dialogue: 0,0:05:44.89,0:05:48.97,BottomCenter,,0000,0000,0000,,Your punches won't work against me!
+Dialogue: 0,0:05:50.59,0:05:51.93,BottomCenter,,0000,0000,0000,,I see.
+Dialogue: 0,0:05:52.47,0:05:53.76,BottomCenter,,0000,0000,0000,,G-Give that back!
+Dialogue: 0,0:05:53.84,0:05:58.34,BottomCenter,,0000,0000,0000,,That's the Holy Maiden's Pendant,\Nwhich holds the power of Goddess Palmia!
+Dialogue: 0,0:05:58.43,0:06:01.26,BottomCenter,,0000,0000,0000,,I will give it back... with my fist.
+Dialogue: 0,0:06:02.84,0:06:06.68,BottomCenter,,0000,0000,0000,,Do you realize what it is that you've done?
+Dialogue: 0,0:06:07.30,0:06:09.93,BottomCenter,,0000,0000,0000,,To lose Prince Julius to a lowlife like you...
+Dialogue: 0,0:06:10.01,0:06:11.64,BottomCenter,,0000,0000,0000,,P-Please... spare me...
+Dialogue: 0,0:06:11.72,0:06:14.09,BottomCenter,,0000,0000,0000,,Apologize to Lord Julius in the next world.
+Dialogue: 0,0:06:18.43,0:06:21.89,BottomCenter,,0000,0000,0000,,Prince Julius. I have avenged you.
+Dialogue: 0,0:06:21.97,0:06:27.51,BottomCenter,,0000,0000,0000,,Watch over us from heaven in peace.
+Dialogue: 0,0:06:28.93,0:06:30.84,BottomCenter,,0000,0000,0000,,I'm not dead yet!
+Dialogue: 0,0:06:32.05,0:06:34.18,BottomCenter,,0000,0000,0000,,What are you doing, Your Highness?!
+Dialogue: 0,0:06:34.26,0:06:35.22,BottomCenter,,0000,0000,0000,,P-Prince Julius!
+Dialogue: 0,0:06:35.30,0:06:38.01,BottomCenter,,0000,0000,0000,,It's a good thing the healing magic worked!
+Dialogue: 0,0:06:38.47,0:06:40.76,BottomCenter,,0000,0000,0000,,I'm not dead just yet.
+Dialogue: 0,0:06:41.30,0:06:42.97,BottomCenter,,0000,0000,0000,,Disappointed?
+Dialogue: 0,0:06:43.89,0:06:45.18,BottomCenter,,0000,0000,0000,,No.
+Dialogue: 0,0:06:45.59,0:06:47.64,BottomCenter,,0000,0000,0000,,I'm glad to see you well.
+Dialogue: 0,0:06:58.26,0:07:00.22,BottomCenter,,0000,0000,0000,,He pulled through, huh?
+Dialogue: 0,0:07:00.30,0:07:01.97,BottomCenter,,0000,0000,0000,,Tough guy.
+Dialogue: 0,0:07:02.34,0:07:03.30,BottomCenter,,0000,0000,0000,,Scarlet.
+Dialogue: 0,0:07:03.39,0:07:04.47,BottomCenter,,0000,0000,0000,,Yes?
+Dialogue: 0,0:07:04.55,0:07:06.55,BottomCenter,,0000,0000,0000,,Did you get what you were after?
+Dialogue: 0,0:07:07.26,0:07:08.39,BottomCenter,,0000,0000,0000,,Yes.
+Dialogue: 0,0:07:08.93,0:07:10.59,BottomCenter,,0000,0000,0000,,I feel so much better.
+Dialogue: 0,0:07:20.47,0:07:22.47,BottomCenter,,0000,0000,0000,,I'm just glad you're well.
+Dialogue: 0,0:07:22.55,0:07:26.59,BottomCenter,,0000,0000,0000,,You may have broken every\Nbone in my body, you know.
+Dialogue: 0,0:07:26.68,0:07:28.34,BottomCenter,,0000,0000,0000,,Surely you jest.
+Dialogue: 0,0:07:28.43,0:07:32.34,BottomCenter,,0000,0000,0000,,Your body is hardier\Nthan any material in this world.
+Dialogue: 0,0:07:32.43,0:07:35.80,BottomCenter,,0000,0000,0000,,Simply falling from a tree\Ncould not possibly do you harm.
+Dialogue: 0,0:07:35.89,0:07:41.18,BottomCenter,,0000,0000,0000,,I was propelled into that tree\Nfrom another kingdom.
+Dialogue: 0,0:07:41.26,0:07:45.30,BottomCenter,,0000,0000,0000,,Surviving it used up all the blessing I had.
+Dialogue: 0,0:07:50.30,0:07:53.43,BottomCenter,,0000,0000,0000,,Speaking of, did you enjoy\Nthe toy you were after?
+Dialogue: 0,0:07:53.51,0:07:56.68,BottomCenter,,0000,0000,0000,,Yes. Far more than expected.
+Dialogue: 0,0:07:57.05,0:08:00.47,BottomCenter,,0000,0000,0000,,I can't wait for the day we meet again.
+Dialogue: 0,0:08:02.26,0:08:04.05,BottomCenter,,0000,0000,0000,,Extra! Extra!
+Dialogue: 0,0:08:04.14,0:08:07.47,BottomCenter,,0000,0000,0000,,Wicked Minister Godwin has been arrested!
+Dialogue: 0,0:08:09.30,0:08:12.76,BottomCenter,,0000,0000,0000,,Sounds like Lady Scarlet is at it again!
+Dialogue: 0,0:08:12.84,0:08:15.43,BottomCenter,,0000,0000,0000,,She kicked him off the roof of the building!
+Dialogue: 0,0:08:15.51,0:08:17.26,BottomCenter,,0000,0000,0000,,That's our Bloodstained Lady!
+Dialogue: 0,0:08:17.34,0:08:20.89,BottomCenter,,0000,0000,0000,,No, we must call her\Nthe Kingdom's Iron-Fisted Savior!
+Dialogue: 0,0:08:20.97,0:08:23.30,BottomCenter,,0000,0000,0000,,"The Flying Godwin Incident."
+Dialogue: 0,0:08:23.39,0:08:27.18,BottomCenter,,0000,0000,0000,,Lady Scarlet went the extra mile again.
+Dialogue: 0,0:08:27.26,0:08:29.51,BottomCenter,,0000,0000,0000,,There were so many reporters!
+Dialogue: 0,0:08:29.59,0:08:34.05,BottomCenter,,0000,0000,0000,,They all want to know Lady Scarlet's\Nfavorite books and the names of her pets!
+Dialogue: 0,0:08:34.14,0:08:35.97,BottomCenter,,0000,0000,0000,,Her pets...
+Dialogue: 0,0:08:36.09,0:08:38.43,BottomCenter,,0000,0000,0000,,An elegant white cat\Nwould be perfect for her!
+Dialogue: 0,0:08:38.51,0:08:41.68,BottomCenter,,0000,0000,0000,,No, a wise black dog, of course!
+Dialogue: 0,0:08:42.51,0:08:43.97,BottomCenter,,0000,0000,0000,,Rex. Shake.
+Dialogue: 0,0:08:45.55,0:08:47.64,BottomCenter,,0000,0000,0000,,There, there. Good boy.
+Dialogue: 0,0:08:49.68,0:08:51.39,BottomCenter,,0000,0000,0000,,Lady Scarlet.
+Dialogue: 0,0:08:51.47,0:08:52.80,BottomCenter,,0000,0000,0000,,Cervantes.
+Dialogue: 0,0:08:52.89,0:08:56.84,BottomCenter,,0000,0000,0000,,Regarding the item you asked me to develop...
+Dialogue: 0,0:08:57.47,0:09:01.47,BottomCenter,,0000,0000,0000,,I asked the traders\Nto have them stocked in town.
+Dialogue: 0,0:09:01.55,0:09:04.05,BottomCenter,,0000,0000,0000,,However, I do not know if they will sell.
+Dialogue: 0,0:09:04.14,0:09:08.64,BottomCenter,,0000,0000,0000,,I'm sure they will. It seemed to be\Na big hit with Prince Julius, at least.
+Dialogue: 0,0:09:08.72,0:09:10.26,BottomCenter,,0000,0000,0000,,No doubt, ma'am.
+Dialogue: 0,0:09:10.34,0:09:11.34,BottomCenter,,0000,0000,0000,,I must add,
+Dialogue: 0,0:09:11.43,0:09:16.30,BottomCenter,,0000,0000,0000,,Nanaka has been watching you for some time,\Nas if desiring your affections.
+Dialogue: 0,0:09:16.39,0:09:17.43,BottomCenter,,0000,0000,0000,,Oh.
+Dialogue: 0,0:09:17.51,0:09:18.55,BottomCenter,,0000,0000,0000,,Come here!
+Dialogue: 0,0:09:19.51,0:09:20.55,BottomCenter,,0000,0000,0000,,Woof!
+Dialogue: 0,0:09:20.93,0:09:22.64,BottomCenter,,0000,0000,0000,,Hey! Nanaka!
+Dialogue: 0,0:09:22.72,0:09:27.39,BottomCenter,,0000,0000,0000,,We'll be having guests soon!\NYou need to be ready to meet them!
+Dialogue: 0,0:09:36.51,0:09:38.39,BottomCenter,,0000,0000,0000,,{\i1}What am I after?{\i0}
+Dialogue: 0,0:09:38.72,0:09:40.97,BottomCenter,,0000,0000,0000,,{\i1}A happy ending, of course.{\i0}
+Dialogue: 0,0:09:41.34,0:09:42.72,BottomCenter,,0000,0000,0000,,Who are you?
+Dialogue: 0,0:09:42.97,0:09:45.51,BottomCenter,,0000,0000,0000,,The prisoners here aren't allowed visitors.
+Dialogue: 0,0:09:51.39,0:09:53.22,BottomCenter,,0000,0000,0000,,By all means, go in!
+Dialogue: 0,0:09:53.93,0:09:56.59,BottomCenter,,0000,0000,0000,,{\i1}I'll fall madly in love{\i0}\N{\i1}with a handsome prince,{\i0}
+Dialogue: 0,0:09:56.68,0:09:59.18,BottomCenter,,0000,0000,0000,,{\i1}overcome countless trials to be with him,{\i0}
+Dialogue: 0,0:09:59.26,0:10:02.05,BottomCenter,,0000,0000,0000,,{\i1}and become a princess beloved by all.{\i0}
+Dialogue: 0,0:10:02.55,0:10:06.59,BottomCenter,,0000,0000,0000,,{\i1}That's the happy ending I'll create!{\i0}
+Dialogue: 0,0:10:09.59,0:10:11.97,BottomCenter,,0000,0000,0000,,Oh, you're here at last!
+Dialogue: 0,0:10:12.34,0:10:13.89,BottomCenter,,0000,0000,0000,,What do you ask of me?
+Dialogue: 0,0:10:13.97,0:10:17.93,BottomCenter,,0000,0000,0000,,If you'll let me out,\NI'll gladly serve Goddess Palmia—
+Dialogue: 0,0:10:18.01,0:10:19.47,BottomCenter,,0000,0000,0000,,Minister Godwin.
+Dialogue: 0,0:10:19.55,0:10:27.22,BottomCenter,,0000,0000,0000,,I am grateful that you suppressed Dianism\Nto make Palmianism the state religion.
+Dialogue: 0,0:10:27.30,0:10:30.18,BottomCenter,,0000,0000,0000,,Y-Yes, of course! Of course I did!
+Dialogue: 0,0:10:30.26,0:10:33.22,BottomCenter,,0000,0000,0000,,Then, if you'll release me—
+Dialogue: 0,0:10:34.55,0:10:38.18,BottomCenter,,0000,0000,0000,,Receive the blessings of Goddess Palmia.
+Dialogue: 0,0:10:53.64,0:10:57.30,BottomCenter,,0000,0000,0000,,I suppose this is goodbye forever...
+Dialogue: 0,0:10:57.39,0:10:59.01,BottomCenter,,0000,0000,0000,,Minister Godwin.
+Dialogue: 0,0:11:00.14,0:11:05.30,BottomCenter,,0000,0000,0000,,Now, it's time to tear you down\Nfrom your glorious stage...
+Dialogue: 0,0:11:05.76,0:11:10.89,BottomCenter,,0000,0000,0000,,Hateful villainess Scarlet El Vandimion.
+Dialogue: 0,0:11:15.39,0:11:16.89,BottomCenter,,0000,0000,0000,,Godwin is dead?
+Dialogue: 0,0:11:16.97,0:11:19.09,BottomCenter,,0000,0000,0000,,It appears he took poison.
+Dialogue: 0,0:11:19.18,0:11:24.55,BottomCenter,,0000,0000,0000,,Hard to believe a man so\Nself-serving would kill himself.
+Dialogue: 0,0:11:24.64,0:11:28.05,BottomCenter,,0000,0000,0000,,Yes. The situation is quite suspicious.
+Dialogue: 0,0:11:28.14,0:11:33.01,BottomCenter,,0000,0000,0000,,And it's concerning that Terenezza, the woman\Nin my sister's report, is unaccounted for.
+Dialogue: 0,0:11:33.43,0:11:36.43,BottomCenter,,0000,0000,0000,,Leo, I brought what you asked for.
+Dialogue: 0,0:11:36.51,0:11:37.43,BottomCenter,,0000,0000,0000,,Thank you.
+Dialogue: 0,0:11:37.51,0:11:42.51,BottomCenter,,0000,0000,0000,,The one who incited Godwin, Terenezza...
+Dialogue: 0,0:11:42.59,0:11:44.39,BottomCenter,,0000,0000,0000,,Just who is this girl?
+Dialogue: 0,0:11:44.93,0:11:46.68,BottomCenter,,0000,0000,0000,,Palmianism...
+Dialogue: 0,0:11:46.76,0:11:49.34,BottomCenter,,0000,0000,0000,,Some troublesome people are getting involved.
+Dialogue: 0,0:11:50.22,0:11:51.59,BottomCenter,,0000,0000,0000,,Palmianism?
+Dialogue: 0,0:11:51.68,0:11:54.89,BottomCenter,,0000,0000,0000,,One of the religions in Pallistan.
+Dialogue: 0,0:11:55.14,0:12:00.14,BottomCenter,,0000,0000,0000,,Specifically, there are two major\Nreligious organizations in the kingdom.
+Dialogue: 0,0:12:00.97,0:12:05.97,BottomCenter,,0000,0000,0000,,One has been gaining believers among\Npeople in power in recent years.
+Dialogue: 0,0:12:06.09,0:12:08.76,BottomCenter,,0000,0000,0000,,Palmianism—it's even been\Nmade the official state religion.
+Dialogue: 0,0:12:09.34,0:12:13.72,BottomCenter,,0000,0000,0000,,It worships Palmia,\Ngoddess of beauty and love.
+Dialogue: 0,0:12:14.14,0:12:19.51,BottomCenter,,0000,0000,0000,,A religion led by a nouveau riche merchant\Nthat lacks any hint of gravity.
+Dialogue: 0,0:12:21.76,0:12:25.14,BottomCenter,,0000,0000,0000,,I can see how it'd have ties to Godwin.
+Dialogue: 0,0:12:25.22,0:12:28.97,BottomCenter,,0000,0000,0000,,It smells like the kind of thing\Ncorrupt nobles would be all over.
+Dialogue: 0,0:12:29.05,0:12:30.76,BottomCenter,,0000,0000,0000,,There's one more religion.
+Dialogue: 0,0:12:30.84,0:12:33.59,BottomCenter,,0000,0000,0000,,It's existed since the kingdom's founding—
+Dialogue: 0,0:12:33.68,0:12:39.05,BottomCenter,,0000,0000,0000,,Dianism, which venerates Saint Diana,\Na girl with the power of exorcism.
+Dialogue: 0,0:12:39.72,0:12:41.26,BottomCenter,,0000,0000,0000,,It's not the state religion,
+Dialogue: 0,0:12:41.34,0:12:44.18,BottomCenter,,0000,0000,0000,,but if you asked which was\Nmore deserving of being the title,
+Dialogue: 0,0:12:44.26,0:12:47.47,BottomCenter,,0000,0000,0000,,most people would say Dianism.
+Dialogue: 0,0:12:47.55,0:12:52.76,BottomCenter,,0000,0000,0000,,Though not all of them\Nare welcoming of Dianism either.
+Dialogue: 0,0:12:53.18,0:12:54.97,BottomCenter,,0000,0000,0000,,That reminds me, Lord Leonardo.
+Dialogue: 0,0:12:55.09,0:12:57.97,BottomCenter,,0000,0000,0000,,With the Dianism ceremony coming up soon...
+Dialogue: 0,0:12:58.22,0:12:59.89,BottomCenter,,0000,0000,0000,,I'm counting on you.
+Dialogue: 0,0:12:59.97,0:13:03.64,BottomCenter,,0000,0000,0000,,I'm sure this year's holy land pilgrimage\Nwill be anything but simple.
+Dialogue: 0,0:13:04.89,0:13:08.80,BottomCenter,,0000,0000,0000,,It may put a severe burden on Scarlet as well.
+Dialogue: 0,0:13:10.97,0:13:13.68,BottomCenter,,0000,0000,0000,,Leo. How is Scarlet doing?
+Dialogue: 0,0:13:13.76,0:13:15.89,BottomCenter,,0000,0000,0000,,She's feeling much better.
+Dialogue: 0,0:13:16.39,0:13:20.97,BottomCenter,,0000,0000,0000,,Yesterday, she said she was going to\Nhunt food for her dragon herself.
+Dialogue: 0,0:13:22.05,0:13:24.22,BottomCenter,,0000,0000,0000,,She is a truly interesting woman.
+Dialogue: 0,0:13:25.22,0:13:29.80,BottomCenter,,0000,0000,0000,,With Scarlet by my side,\NI'm sure I would never get bored.
+Dialogue: 0,0:13:30.22,0:13:33.68,BottomCenter,,0000,0000,0000,,Maybe I'll really ask for her hand.
+Dialogue: 0,0:13:34.05,0:13:35.64,BottomCenter,,0000,0000,0000,,Don't be absurd.
+Dialogue: 0,0:13:35.72,0:13:38.72,BottomCenter,,0000,0000,0000,,You already took your vows\Nwith her, didn't you?
+Dialogue: 0,0:13:38.80,0:13:40.64,BottomCenter,,0000,0000,0000,,You've sworn your lives to each other!
+Dialogue: 0,0:13:40.93,0:13:43.26,BottomCenter,,0000,0000,0000,,Wait, is that true?!
+Dialogue: 0,0:13:43.34,0:13:44.72,BottomCenter,,0000,0000,0000,,It's top secret, of course.
+Dialogue: 0,0:13:45.09,0:13:47.34,BottomCenter,,0000,0000,0000,,I'm sure an official announcement\Nwill come soon.
+Dialogue: 0,0:13:47.43,0:13:48.43,BottomCenter,,0000,0000,0000,,When it does—
+Dialogue: 0,0:13:48.51,0:13:51.09,BottomCenter,,0000,0000,0000,,{\i1}I can't wait to see his face{\i0}\N{\i1}when he figures it out.{\i0}
+Dialogue: 0,0:13:51.18,0:13:54.68,BottomCenter,,0000,0000,0000,,{\i1}Now, perhaps I'll go see my beloved.{\i0}
+Dialogue: 0,0:13:57.43,0:13:59.39,TopCenter,,0000,0000,0000,,SEVERAL DAYS LATER
+Dialogue: 0,0:14:01.76,0:14:04.51,BottomCenter,,0000,0000,0000,,That's enough of an outing.\NLet's return home.
+Dialogue: 0,0:14:04.59,0:14:06.93,BottomCenter,,0000,0000,0000,,Our visitors will be arriving soon.
+Dialogue: 0,0:14:09.76,0:14:11.72,BottomCenter,,0000,0000,0000,,It's such a pleasure to see you,
+Dialogue: 0,0:14:11.80,0:14:16.76,BottomCenter,,0000,0000,0000,,Lady Rosalia Rei Madeleine,\NLady Envi Mel Champagne.
+Dialogue: 0,0:14:17.59,0:14:19.55,BottomCenter,,0000,0000,0000,,Wait. What's that?
+Dialogue: 0,0:14:20.14,0:14:22.89,BottomCenter,,0000,0000,0000,,A dragon? What's it doing here?!
+Dialogue: 0,0:14:22.97,0:14:24.72,BottomCenter,,0000,0000,0000,,Ah, that's simply—
+Dialogue: 0,0:14:24.80,0:14:25.76,BottomCenter,,0000,0000,0000,,We have to stop it!
+Dialogue: 0,0:14:29.05,0:14:30.14,BottomCenter,,0000,0000,0000,,Oh?
+Dialogue: 0,0:14:35.72,0:14:41.51,BottomCenter,,0000,0000,0000,,And so you mistook Rex for an enemy, did you?
+Dialogue: 0,0:14:41.59,0:14:45.09,BottomCenter,,0000,0000,0000,,Of course we did! Dragons are mounts\Nused by a hostile kingdom.
+Dialogue: 0,0:14:45.18,0:14:46.97,BottomCenter,,0000,0000,0000,,It was kill or be killed!
+Dialogue: 0,0:14:47.09,0:14:49.47,BottomCenter,,0000,0000,0000,,Gotta seize the initiative.
+Dialogue: 0,0:14:49.84,0:14:52.97,BottomCenter,,0000,0000,0000,,{\i1}I'm glad to see they haven't changed.{\i0}
+Dialogue: 0,0:14:53.05,0:14:55.84,BottomCenter,,0000,0000,0000,,It's been some time since\Nwe were all together like this.
+Dialogue: 0,0:14:55.93,0:14:57.68,BottomCenter,,0000,0000,0000,,How have you been?
+Dialogue: 0,0:14:57.76,0:15:00.97,BottomCenter,,0000,0000,0000,,In the month you've been away,
+Dialogue: 0,0:15:01.05,0:15:03.89,BottomCenter,,0000,0000,0000,,I've held absolute power\Nover the academy dorm!
+Dialogue: 0,0:15:03.97,0:15:06.05,BottomCenter,,0000,0000,0000,,It's been truly wonderful.
+Dialogue: 0,0:15:06.14,0:15:07.05,BottomCenter,,0000,0000,0000,,Liar.
+Dialogue: 0,0:15:07.14,0:15:09.30,BottomCenter,,0000,0000,0000,,You were bored without your rival there.
+Dialogue: 0,0:15:09.39,0:15:10.97,BottomCenter,,0000,0000,0000,,Rosa!
+Dialogue: 0,0:15:11.05,0:15:14.59,BottomCenter,,0000,0000,0000,,Yesterday, you bought up all\Nthe healing potions around town...
+Dialogue: 0,0:15:14.68,0:15:18.64,BottomCenter,,0000,0000,0000,,Say another word and\NI'll seal your mouth with ice magic!
+Dialogue: 0,0:15:21.55,0:15:24.59,BottomCenter,,0000,0000,0000,,You {\i1}are{\i0} my roommate, Lady Scarlet.
+Dialogue: 0,0:15:24.68,0:15:28.89,BottomCenter,,0000,0000,0000,,I had hoped you would recover quickly\Nand return to tidy up the dorm.
+Dialogue: 0,0:15:28.97,0:15:32.80,BottomCenter,,0000,0000,0000,,Sometimes she cries.\N"It's almost graduation! I miss her!"
+Dialogue: 0,0:15:32.89,0:15:34.84,BottomCenter,,0000,0000,0000,,I-I've never cried!
+Dialogue: 0,0:15:34.93,0:15:38.80,BottomCenter,,0000,0000,0000,,I wish to graduate promptly\Nand marry a fine gentleman!
+Dialogue: 0,0:15:38.89,0:15:40.80,BottomCenter,,0000,0000,0000,,No need to hurry!
+Dialogue: 0,0:15:40.89,0:15:44.76,BottomCenter,,0000,0000,0000,,The rumors say you've had many suitors already.
+Dialogue: 0,0:15:44.84,0:15:48.47,BottomCenter,,0000,0000,0000,,Oh, not at all! None of them are serious.
+Dialogue: 0,0:15:48.55,0:15:53.68,BottomCenter,,0000,0000,0000,,It's got to be the kind of person\Nwho would risk his life for you!
+Dialogue: 0,0:15:54.51,0:15:57.26,BottomCenter,,0000,0000,0000,,You're such a romantic, Lady Envi!
+Dialogue: 0,0:15:57.34,0:15:59.84,BottomCenter,,0000,0000,0000,,I-It's just hypothetical!
+Dialogue: 0,0:16:05.80,0:16:09.39,BottomCenter,,0000,0000,0000,,Don't you have any interest\Nin marriage, Scarlet?
+Dialogue: 0,0:16:09.47,0:16:11.89,BottomCenter,,0000,0000,0000,,Ah... Me?
+Dialogue: 0,0:16:13.43,0:16:14.72,BottomCenter,,0000,0000,0000,,Scarlet.
+Dialogue: 0,0:16:14.80,0:16:16.34,BottomCenter,,0000,0000,0000,,I'm still entertaining.
+Dialogue: 0,0:16:16.43,0:16:18.39,BottomCenter,,0000,0000,0000,,I'll come to play with you later.
+Dialogue: 0,0:16:18.47,0:16:20.93,BottomCenter,,0000,0000,0000,,I didn't come to play.
+Dialogue: 0,0:16:21.01,0:16:22.84,BottomCenter,,0000,0000,0000,,You've got a visitor.
+Dialogue: 0,0:16:23.26,0:16:25.55,BottomCenter,,0000,0000,0000,,I came to check in on your recovery, but...
+Dialogue: 0,0:16:26.43,0:16:28.05,BottomCenter,,0000,0000,0000,,{\i1}That voice...{\i0}
+Dialogue: 0,0:16:28.64,0:16:30.26,BottomCenter,,0000,0000,0000,,Prince Julius?!
+Dialogue: 0,0:16:30.72,0:16:34.30,BottomCenter,,0000,0000,0000,,A pleasure to see you, Envi, Rosalia.
+Dialogue: 0,0:16:34.39,0:16:37.68,BottomCenter,,0000,0000,0000,,I-It is truly a pleasure\Nto see you, Your Highness!
+Dialogue: 0,0:16:37.76,0:16:39.30,BottomCenter,,0000,0000,0000,,A-A pleasure!
+Dialogue: 0,0:16:39.39,0:16:42.80,BottomCenter,,0000,0000,0000,,I hope I'm not imposing.
+Dialogue: 0,0:16:42.89,0:16:45.34,BottomCenter,,0000,0000,0000,,As a matter of fact,\NI was having tea with my friends—
+Dialogue: 0,0:16:45.43,0:16:47.76,BottomCenter,,0000,0000,0000,,N-No, not at all!
+Dialogue: 0,0:16:47.84,0:16:52.05,BottomCenter,,0000,0000,0000,,What an honor it is to see you\Nwhen school isn't in session!
+Dialogue: 0,0:16:55.30,0:16:58.72,BottomCenter,,0000,0000,0000,,Might I borrow Scarlet for a moment?
+Dialogue: 0,0:16:58.80,0:16:59.84,BottomCenter,,0000,0000,0000,,Pardon?
+Dialogue: 0,0:17:02.89,0:17:06.22,BottomCenter,,0000,0000,0000,,There is something I wish\Nto discuss privately.
+Dialogue: 0,0:17:08.05,0:17:09.18,BottomCenter,,0000,0000,0000,,Go on! Go on!
+Dialogue: 0,0:17:09.26,0:17:11.18,BottomCenter,,0000,0000,0000,,Borrow her as long as you like!
+Dialogue: 0,0:17:11.26,0:17:12.64,BottomCenter,,0000,0000,0000,,{\i1}Envi?{\i0}
+Dialogue: 0,0:17:13.72,0:17:14.84,BottomCenter,,0000,0000,0000,,{\i1}Rosa?!{\i0}
+Dialogue: 0,0:17:15.34,0:17:16.97,BottomCenter,,0000,0000,0000,,I shall return her to you soon.
+Dialogue: 0,0:17:17.43,0:17:19.80,BottomCenter,,0000,0000,0000,,{\i1}You absolute traitors.{\i0}
+Dialogue: 0,0:17:25.51,0:17:28.89,BottomCenter,,0000,0000,0000,,Have you heard?\NGodwin died while in custody.
+Dialogue: 0,0:17:28.97,0:17:29.97,BottomCenter,,0000,0000,0000,,Yes.
+Dialogue: 0,0:17:30.30,0:17:35.22,BottomCenter,,0000,0000,0000,,I investigated Terenezza\Nin accordance with your report...
+Dialogue: 0,0:17:36.01,0:17:38.64,BottomCenter,,0000,0000,0000,,But Kyle knew nothing about her.
+Dialogue: 0,0:17:39.59,0:17:43.72,BottomCenter,,0000,0000,0000,,I have no other leads, and her\Ncurrent whereabouts remain unknown.
+Dialogue: 0,0:17:44.30,0:17:45.72,BottomCenter,,0000,0000,0000,,I see.
+Dialogue: 0,0:17:46.51,0:17:51.18,BottomCenter,,0000,0000,0000,,{\i1}He's right. We couldn't have discussed{\i0}\N{\i1}this in front of Envi and Rosa.{\i0}
+Dialogue: 0,0:17:52.01,0:17:54.51,BottomCenter,,0000,0000,0000,,Were you hoping I'd want to\Nsay something else?
+Dialogue: 0,0:17:54.59,0:17:56.14,BottomCenter,,0000,0000,0000,,I cannot imagine anything.
+Dialogue: 0,0:17:57.09,0:17:58.97,BottomCenter,,0000,0000,0000,,Is there something else you wish to say?
+Dialogue: 0,0:17:59.09,0:18:02.47,BottomCenter,,0000,0000,0000,,Your hair hasn't yet gone back to normal?
+Dialogue: 0,0:18:02.55,0:18:03.47,BottomCenter,,0000,0000,0000,,No.
+Dialogue: 0,0:18:03.55,0:18:07.26,BottomCenter,,0000,0000,0000,,I've considered a visit\Nto the hot spring soon.
+Dialogue: 0,0:18:07.72,0:18:11.84,BottomCenter,,0000,0000,0000,,The waters are said to ease physical\Nand mental harm caused by blessings.
+Dialogue: 0,0:18:11.93,0:18:13.39,BottomCenter,,0000,0000,0000,,A fine idea.
+Dialogue: 0,0:18:13.47,0:18:17.18,BottomCenter,,0000,0000,0000,,You are indispensable\Nto the future of this kingdom.
+Dialogue: 0,0:18:17.68,0:18:21.59,BottomCenter,,0000,0000,0000,,I would not want to lose you\Nover something so trivial.
+Dialogue: 0,0:18:23.51,0:18:27.47,BottomCenter,,0000,0000,0000,,I could say the same to you, of course.
+Dialogue: 0,0:18:27.55,0:18:28.89,BottomCenter,,0000,0000,0000,,Beg pardon?
+Dialogue: 0,0:18:28.97,0:18:32.80,BottomCenter,,0000,0000,0000,,I must ask that you never\Ndo anything so foolish again.
+Dialogue: 0,0:18:33.39,0:18:37.34,BottomCenter,,0000,0000,0000,,Risking your life to save me...
+Dialogue: 0,0:18:38.14,0:18:43.55,BottomCenter,,0000,0000,0000,,Naturally, I am happy to be considered\Nimportant by the royal family...
+Dialogue: 0,0:18:45.09,0:18:49.34,BottomCenter,,0000,0000,0000,,I realize that the blessing of\Nthe God of Time, Chronoa, is important,
+Dialogue: 0,0:18:49.43,0:18:51.34,BottomCenter,,0000,0000,0000,,but if anything should happen\Nto our next king—
+Dialogue: 0,0:18:51.43,0:18:52.51,BottomCenter,,0000,0000,0000,,Scarlet.
+Dialogue: 0,0:18:53.09,0:18:56.01,BottomCenter,,0000,0000,0000,,May I pick the roses here?
+Dialogue: 0,0:18:56.72,0:18:59.26,BottomCenter,,0000,0000,0000,,Yes, I don't mind.
+Dialogue: 0,0:19:01.55,0:19:06.76,BottomCenter,,0000,0000,0000,,Do you remember when we went shopping\Nin the merchants' district of Granhilde?
+Dialogue: 0,0:19:06.84,0:19:11.30,BottomCenter,,0000,0000,0000,,I'm told that long ago, my parents\Nwould disguise themselves as commoners
+Dialogue: 0,0:19:11.39,0:19:14.05,BottomCenter,,0000,0000,0000,,to enjoy time together there as well.
+Dialogue: 0,0:19:14.14,0:19:15.89,BottomCenter,,0000,0000,0000,,That is a surprise.
+Dialogue: 0,0:19:16.43,0:19:18.72,BottomCenter,,0000,0000,0000,,They have such an austere air about them.
+Dialogue: 0,0:19:19.05,0:19:22.51,BottomCenter,,0000,0000,0000,,They only look serious on the outside.
+Dialogue: 0,0:19:23.97,0:19:28.22,BottomCenter,,0000,0000,0000,,My father showered my mother\Nwith gifts and marriage proposals,
+Dialogue: 0,0:19:28.30,0:19:30.39,BottomCenter,,0000,0000,0000,,as many times as there were\Nstars in the sky.
+Dialogue: 0,0:19:30.47,0:19:34.09,BottomCenter,,0000,0000,0000,,She found it exhausting\Nuntil he gave her a particular gift.
+Dialogue: 0,0:19:35.01,0:19:38.14,BottomCenter,,0000,0000,0000,,Not a shining crown of gold and jewels,
+Dialogue: 0,0:19:39.47,0:19:44.47,BottomCenter,,0000,0000,0000,,but one made by my father, the heir\Nto the throne, with his own hands...
+Dialogue: 0,0:19:47.43,0:19:49.01,BottomCenter,,0000,0000,0000,,And with all of his love.
+Dialogue: 0,0:19:53.97,0:19:55.43,BottomCenter,,0000,0000,0000,,Scarlet.
+Dialogue: 0,0:19:55.76,0:19:58.05,BottomCenter,,0000,0000,0000,,I need you.
+Dialogue: 0,0:19:59.80,0:20:05.55,BottomCenter,,0000,0000,0000,,When you are by my side,\Nthe whole world sparkles in dazzling color.
+Dialogue: 0,0:20:06.14,0:20:10.68,BottomCenter,,0000,0000,0000,,A world where everything\Nonce seemed gray and boring...
+Dialogue: 0,0:20:10.76,0:20:14.34,BottomCenter,,0000,0000,0000,,You have given it color\Nwith a veil of fresh blood.
+Dialogue: 0,0:20:15.76,0:20:17.18,BottomCenter,,0000,0000,0000,,And...
+Dialogue: 0,0:20:19.43,0:20:21.68,BottomCenter,,0000,0000,0000,,you have stolen my heart.
+Dialogue: 0,0:20:23.55,0:20:27.18,BottomCenter,,0000,0000,0000,,Will you remain with me always?
+Dialogue: 0,0:20:28.30,0:20:29.97,BottomCenter,,0000,0000,0000,,My most beloved...
+Dialogue: 0,0:20:31.26,0:20:32.43,BottomCenter,,0000,0000,0000,,toy.
+Dialogue: 0,0:20:35.26,0:20:37.64,BottomCenter,,0000,0000,0000,,What's wrong? You've gone pale.
+Dialogue: 0,0:20:37.72,0:20:39.51,BottomCenter,,0000,0000,0000,,May I ask a question?
+Dialogue: 0,0:20:39.59,0:20:43.09,BottomCenter,,0000,0000,0000,,Was "love" the feeling\Nyou put into this rose crown?
+Dialogue: 0,0:20:43.18,0:20:44.80,BottomCenter,,0000,0000,0000,,Of course it was.
+Dialogue: 0,0:20:44.89,0:20:47.76,BottomCenter,,0000,0000,0000,,Love for my exceptionally amusing toy.
+Dialogue: 0,0:20:49.59,0:20:54.64,BottomCenter,,0000,0000,0000,,You weren't thinking I saw you as\Nan object of {\i1}romantic{\i0} love, were you?
+Dialogue: 0,0:20:56.47,0:20:58.22,BottomCenter,,0000,0000,0000,,Ah, forgive me.
+Dialogue: 0,0:20:58.30,0:21:01.09,BottomCenter,,0000,0000,0000,,You are, of course, a woman of a certain age.
+Dialogue: 0,0:21:01.18,0:21:03.22,BottomCenter,,0000,0000,0000,,I'm so used to seeing you\Npunch people through walls
+Dialogue: 0,0:21:03.30,0:21:07.05,BottomCenter,,0000,0000,0000,,and beat prime ministers half to death,
+Dialogue: 0,0:21:07.14,0:21:10.09,BottomCenter,,0000,0000,0000,,I nearly forgot you were human.
+Dialogue: 0,0:21:10.47,0:21:11.97,BottomCenter,,0000,0000,0000,,Yes, I see now.
+Dialogue: 0,0:21:12.09,0:21:14.09,BottomCenter,,0000,0000,0000,,If that's the kind of relationship you seek—
+Dialogue: 0,0:21:14.18,0:21:15.80,BottomCenter,,0000,0000,0000,,Prince Julius.
+Dialogue: 0,0:21:16.30,0:21:18.09,BottomCenter,,0000,0000,0000,,Along with my question...
+Dialogue: 0,0:21:19.09,0:21:24.14,BottomCenter,,0000,0000,0000,,May I ask you for one thing?
+Dialogue: 0,0:21:25.80,0:21:31.22,BottomCenter,,0000,0000,0000,,May I clobber this asshole prince before me?
+Dialogue: 0,0:23:11.80,0:23:13.80,BottomCenter,,0000,0000,0000,,It's time.
+Dialogue: 0,0:23:16.01,0:23:17.34,BottomCenter,,0000,0000,0000,,Saint Diana.
+Dialogue: 0,0:23:17.76,0:23:18.80,BottomCenter,,0000,0000,0000,,Yes.
+Dialogue: 0,0:23:23.51,0:23:25.47,BottomCenter,,0000,0000,0000,,I'll get to see you soon...
+Dialogue: 0,0:23:26.39,0:23:27.68,BottomCenter,,0000,0000,0000,,Big Sister.
+Dialogue: 0,0:23:35.97,0:23:39.80,TopCenter,,0000,0000,0000,,MAY I SEND THIS PIG FLYING INTO THE SKY?
+
+ 
